@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Sant Vishram Baba Vidyalaya – Aurangabad, Maharashtra</title>
+  <meta name="description" content="Shri Sant Vishram Baba Vidyalaya, Aurangabad – Nurturing Minds, Shaping Futures. A premier school in Maharashtra committed to academic excellence and holistic development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Inter:wght@300;400;500;600&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░░ FLOATING PETAL CANVAS ░░░ -->
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <!-- ░░░ NAVBAR ░░░ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <div class="nav-emblem" aria-hidden="true">🪔</div>
+        <div class="nav-title-wrap">
+          <span class="nav-title-hi">श्री संत विश्राम बाबा विद्यालय</span>
+          <span class="nav-title-en">Shri Sant Vishram Baba Vidyalaya</span>
+        </div>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#academics" id="nav-academics">Academics</a></li>
+        <li><a href="#achievements" id="nav-achievements">Achievements</a></li>
+        <li><a href="#notices" id="nav-notices">Notices</a></li>
+        <li><a href="#contact" id="nav-contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta" id="nav-admission">Admissions</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░░ NOTICE TICKER ░░░ -->
+  <div class="ticker-bar" role="marquee" aria-live="polite" aria-label="School announcements">
+    <div class="ticker-label">📢 Latest</div>
+    <div class="ticker-track-wrap">
+      <div class="ticker-track" id="ticker">
+        <span>🎓 Admissions Open for 2025–2026 Academic Year — Apply Now!</span>
+        <span>🏆 Annual Prize Distribution Ceremony – 20th March 2025</span>
+        <span>📚 Class 10 Board Exam Preparation Classes Begin – 15th March</span>
+        <span>🏅 Our students scored 98% in State Science Olympiad!</span>
+        <span>🌿 Tree Plantation Drive – Every Friday – All Students Participate</span>
+        <span>📅 Parent–Teacher Meeting – 25th March 2025, 10 AM</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ░░░ HERO ░░░ -->
+  <section class="hero" id="hero" aria-label="Hero banner">
+    <div class="hero-bg" id="heroBg" role="img" aria-label="School building photograph"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge fade-enter" style="--delay:0.1s">
+        <span class="badge-dot"></span>Aurangabad, Maharashtra · Est. 1994
+      </div>
+      <h1 class="hero-title-hi fade-enter" style="--delay:0.3s">श्री संत विश्राम बाबा विद्यालय</h1>
+      <h2 class="hero-title-en fade-enter" style="--delay:0.5s">Shri Sant Vishram Baba Vidyalaya</h2>
+      <p class="hero-tagline fade-enter" style="--delay:0.7s">Nurturing Minds &nbsp;·&nbsp; Shaping Futures &nbsp;·&nbsp; Serving the Community</p>
+      <div class="hero-actions fade-enter" style="--delay:0.9s">
+        <a href="#about" class="btn-primary" id="hero-learn-more">Discover Our Story</a>
+        <a href="#contact" class="btn-ghost" id="hero-contact">Enroll Today</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ░░░ STATS BAND ░░░ -->
+  <section class="stats-band" id="stats" aria-label="School statistics">
+    <div class="stats-inner">
+      <div class="stat-item" id="stat-0">
+        <div class="stat-icon" aria-hidden="true">🏫</div>
+        <div class="stat-number" data-target="30" data-suffix="+">0</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item" id="stat-1">
+        <div class="stat-icon" aria-hidden="true">👨‍🎓</div>
+        <div class="stat-number" data-target="1200" data-suffix="+">0</div>
+        <div class="stat-label">Students Enrolled</div>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item" id="stat-2">
+        <div class="stat-icon" aria-hidden="true">👩‍🏫</div>
+        <div class="stat-number" data-target="50" data-suffix="+">0</div>
+        <div class="stat-label">Dedicated Teachers</div>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item" id="stat-3">
+        <div class="stat-icon" aria-hidden="true">📊</div>
+        <div class="stat-number" data-target="96" data-suffix="%">0</div>
+        <div class="stat-label">Board Pass Rate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ ABOUT ░░░ -->
+  <section class="about section-pad" id="about" aria-label="About the school">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">About Our School</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal reveal-left">
+          <div class="about-img-outer">
+            <img src="school_photo.jpg" alt="Shri Sant Vishram Baba Vidyalaya school building" class="about-img" loading="lazy" />
+            <div class="about-img-badge">
+              <span class="badge-year">Since</span>
+              <span class="badge-num">1994</span>
+            </div>
+          </div>
+          <div class="about-tagcard">
+            <span class="tagcard-icon" aria-hidden="true">🪔</span>
+            <span class="tagcard-text">Lighting the lamp of knowledge for 30+ years</span>
+          </div>
+        </div>
+        <div class="about-text reveal reveal-right">
+          <p class="about-lead">Rooted in the rich cultural heritage of Maharashtra, Shri Sant Vishram Baba Vidyalaya stands as a beacon of quality education in the heart of Aurangabad.</p>
+          <p class="about-body">Founded in the vision of Sant Vishram Baba's teachings — compassion, discipline, and service — our school has grown from a modest community institution into a nurturing center of excellence that serves hundreds of families each year.</p>
+          <p class="about-body">We believe every child carries a spark of brilliance. Our dedicated faculty and structured curriculum fan that spark into a flame — building not just scholars, but responsible, confident, and kind human beings.</p>
+          <div class="about-values">
+            <div class="value-pill" id="value-1"><span>📖</span> Knowledge</div>
+            <div class="value-pill" id="value-2"><span>🤝</span> Community</div>
+            <div class="value-pill" id="value-3"><span>🏅</span> Excellence</div>
+            <div class="value-pill" id="value-4"><span>❤️</span> Compassion</div>
+            <div class="value-pill" id="value-5"><span>🌿</span> Discipline</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ ACADEMICS ░░░ -->
+  <section class="academics section-pad" id="academics" aria-label="Academics">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Curriculum</div>
+        <h2 class="section-title">Academics at a Glance</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+        <p class="section-sub">Maharashtra State Board affiliated. Marathi medium with strong English foundation.</p>
+      </div>
+      <div class="acad-grid">
+        <div class="acad-card reveal" id="acad-primary" style="--ci:0">
+          <div class="acad-card-top">
+            <div class="acad-icon" aria-hidden="true">🌱</div>
+            <h3 class="acad-title">Primary School</h3>
+            <div class="acad-grade">Class 1 – 4</div>
+          </div>
+          <ul class="acad-subjects" role="list">
+            <li>Marathi Language Arts</li>
+            <li>Mathematics Foundations</li>
+            <li>Environmental Studies</li>
+            <li>English Introduction</li>
+            <li>Drawing & Craft</li>
+          </ul>
+          <div class="acad-footer">Play-based, holistic approach</div>
+        </div>
+        <div class="acad-card reveal" id="acad-middle" style="--ci:1">
+          <div class="acad-card-top">
+            <div class="acad-icon" aria-hidden="true">📚</div>
+            <h3 class="acad-title">Middle School</h3>
+            <div class="acad-grade">Class 5 – 7</div>
+          </div>
+          <ul class="acad-subjects" role="list">
+            <li>Marathi & Hindi</li>
+            <li>English Literature</li>
+            <li>Mathematics</li>
+            <li>General Science</li>
+            <li>Social Science & History</li>
+          </ul>
+          <div class="acad-footer">Conceptual & enquiry-based learning</div>
+        </div>
+        <div class="acad-card reveal" id="acad-secondary" style="--ci:2">
+          <div class="acad-card-top">
+            <div class="acad-icon" aria-hidden="true">🎓</div>
+            <h3 class="acad-title">Secondary School</h3>
+            <div class="acad-grade">Class 8 – 10</div>
+          </div>
+          <ul class="acad-subjects" role="list">
+            <li>Marathi, Hindi & English</li>
+            <li>Algebra & Geometry</li>
+            <li>Physics, Chemistry, Biology</li>
+            <li>History & Political Science</li>
+            <li>Computer Basics</li>
+          </ul>
+          <div class="acad-footer">Maharashtra SSC Board preparation</div>
+        </div>
+      </div>
+
+      <div class="highlights-band reveal">
+        <div class="highlight-item" id="hl-1">
+          <span class="hl-icon" aria-hidden="true">💻</span>
+          <span class="hl-text">Computer Lab</span>
+        </div>
+        <div class="highlight-item" id="hl-2">
+          <span class="hl-icon" aria-hidden="true">📚</span>
+          <span class="hl-text">Well-stocked Library</span>
+        </div>
+        <div class="highlight-item" id="hl-3">
+          <span class="hl-icon" aria-hidden="true">🏃</span>
+          <span class="hl-text">Sports Grounds</span>
+        </div>
+        <div class="highlight-item" id="hl-4">
+          <span class="hl-icon" aria-hidden="true">🔬</span>
+          <span class="hl-text">Science Lab</span>
+        </div>
+        <div class="highlight-item" id="hl-5">
+          <span class="hl-icon" aria-hidden="true">🎨</span>
+          <span class="hl-text">Art & Craft Studio</span>
+        </div>
+        <div class="highlight-item" id="hl-6">
+          <span class="hl-icon" aria-hidden="true">🎵</span>
+          <span class="hl-text">Music & Dance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ ACHIEVEMENTS / GALLERY ░░░ -->
+  <section class="gallery-section section-pad" id="achievements" aria-label="Achievements and gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Pride &amp; Glory</div>
+        <h2 class="section-title">Achievements &amp; Life at School</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="achieve-strip reveal">
+        <div class="achieve-item" id="ach-1">
+          <div class="achieve-icon" aria-hidden="true">🥇</div>
+          <div class="achieve-text">District Rank 1 in SSC Board 2024</div>
+        </div>
+        <div class="achieve-item" id="ach-2">
+          <div class="achieve-icon" aria-hidden="true">🏆</div>
+          <div class="achieve-text">State Science Olympiad Champions</div>
+        </div>
+        <div class="achieve-item" id="ach-3">
+          <div class="achieve-icon" aria-hidden="true">🎤</div>
+          <div class="achieve-text">Best Cultural Program – Zila Parishad</div>
+        </div>
+        <div class="achieve-item" id="ach-4">
+          <div class="achieve-icon" aria-hidden="true">🌳</div>
+          <div class="achieve-text">Green School Award – Maharashtra Govt.</div>
+        </div>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item gallery-hero" id="gal-0">
+          <img src="school_photo.jpg" alt="School building – front entrance" loading="lazy"/>
+          <div class="gallery-caption">Our School Building</div>
+        </div>
+        <div class="gallery-item" id="gal-1" style="background: linear-gradient(135deg, #f97316 0%, #ea580c 100%)">
+          <div class="gallery-placeholder">
+            <span class="gp-icon" aria-hidden="true">📚</span>
+            <span class="gp-label">Annual Day 2024</span>
+          </div>
+          <div class="gallery-caption">Annual Day Celebration</div>
+        </div>
+        <div class="gallery-item" id="gal-2" style="background: linear-gradient(135deg, #854d0e 0%, #713f12 100%)">
+          <div class="gallery-placeholder">
+            <span class="gp-icon" aria-hidden="true">🏅</span>
+            <span class="gp-label">Prize Distribution</span>
+          </div>
+          <div class="gallery-caption">Prize Distribution Ceremony</div>
+        </div>
+        <div class="gallery-item" id="gal-3" style="background: linear-gradient(135deg, #92400e 0%, #78350f 100%)">
+          <div class="gallery-placeholder">
+            <span class="gp-icon" aria-hidden="true">🎨</span>
+            <span class="gp-label">Art Exhibition</span>
+          </div>
+          <div class="gallery-caption">Art Competition Winners</div>
+        </div>
+        <div class="gallery-item" id="gal-4" style="background: linear-gradient(135deg, #c2410c 0%, #9a3412 100%)">
+          <div class="gallery-placeholder">
+            <span class="gp-icon" aria-hidden="true">🏃</span>
+            <span class="gp-label">Sports Day</span>
+          </div>
+          <div class="gallery-caption">Annual Sports Day</div>
+        </div>
+        <div class="gallery-item" id="gal-5" style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%)">
+          <div class="gallery-placeholder">
+            <span class="gp-icon" aria-hidden="true">🔬</span>
+            <span class="gp-label">Science Fair</span>
+          </div>
+          <div class="gallery-caption">Science Exhibition</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ NOTICES / EVENTS ░░░ -->
+  <section class="notices-section section-pad" id="notices" aria-label="Notices and events">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Stay Updated</div>
+        <h2 class="section-title">Notices &amp; Events</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+      <div class="notices-grid">
+        <div class="notice-board reveal reveal-left">
+          <div class="notice-board-header">
+            <span class="nb-icon" aria-hidden="true">📋</span> Notice Board
+          </div>
+          <ul class="notice-list" role="list">
+            <li class="notice-item" id="notice-1">
+              <div class="notice-date">15 Mar 2025</div>
+              <div class="notice-content">
+                <strong>Admissions Open 2025–26</strong>
+                <p>Enroll your child for the new academic year. Forms available at the school office.</p>
+              </div>
+              <span class="notice-tag tag-new">New</span>
+            </li>
+            <li class="notice-item" id="notice-2">
+              <div class="notice-date">20 Mar 2025</div>
+              <div class="notice-content">
+                <strong>Annual Prize Distribution</strong>
+                <p>Ceremony for meritorious students. All parents invited. Venue: School Hall, 10 AM.</p>
+              </div>
+              <span class="notice-tag tag-event">Event</span>
+            </li>
+            <li class="notice-item" id="notice-3">
+              <div class="notice-date">25 Mar 2025</div>
+              <div class="notice-content">
+                <strong>Parent–Teacher Meeting</strong>
+                <p>Scheduled for Classes 8–10 parents. Bring student handbook.</p>
+              </div>
+              <span class="notice-tag tag-imp">Important</span>
+            </li>
+            <li class="notice-item" id="notice-4">
+              <div class="notice-date">1 Apr 2025</div>
+              <div class="notice-content">
+                <strong>Summer Vacation Begins</strong>
+                <p>School resumes 15th June 2025 for new academic year.</p>
+              </div>
+              <span class="notice-tag tag-info">Info</span>
+            </li>
+          </ul>
+        </div>
+        <div class="events-panel reveal reveal-right">
+          <div class="events-header">
+            <span class="nb-icon" aria-hidden="true">📅</span> Upcoming Events
+          </div>
+          <div class="event-cards">
+            <div class="event-card" id="evt-1">
+              <div class="evt-date-box">
+                <span class="evt-day">20</span>
+                <span class="evt-month">MAR</span>
+              </div>
+              <div class="evt-info">
+                <h4>Annual Prize Distribution</h4>
+                <p>🕐 10:00 AM · School Main Hall</p>
+              </div>
+            </div>
+            <div class="event-card" id="evt-2">
+              <div class="evt-date-box">
+                <span class="evt-day">25</span>
+                <span class="evt-month">MAR</span>
+              </div>
+              <div class="evt-info">
+                <h4>Parent–Teacher Meeting</h4>
+                <p>🕐 09:00 AM · Classrooms</p>
+              </div>
+            </div>
+            <div class="event-card" id="evt-3">
+              <div class="evt-date-box">
+                <span class="evt-day">05</span>
+                <span class="evt-month">APR</span>
+              </div>
+              <div class="evt-info">
+                <h4>Science Olympiad Preparation</h4>
+                <p>🕐 11:00 AM · Science Lab</p>
+              </div>
+            </div>
+            <div class="event-card" id="evt-4">
+              <div class="evt-date-box">
+                <span class="evt-day">15</span>
+                <span class="evt-month">JUN</span>
+              </div>
+              <div class="evt-info">
+                <h4>New Academic Year 2025–26</h4>
+                <p>🕐 07:30 AM · School Grounds</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ CONTACT ░░░ -->
+  <section class="contact-section section-pad" id="contact" aria-label="Contact and location">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Find Us</div>
+        <h2 class="section-title">Contact &amp; Location</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal reveal-left">
+          <div class="contact-card" id="cc-address">
+            <div class="cc-icon" aria-hidden="true">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>Shri Sant Vishram Baba Vidyalaya<br/>
+              Nandanvan Colony, Padegaon<br/>
+              Chhatrapati Sambhajinagar (Aurangabad)<br/>
+              Maharashtra – 431004</p>
+            </div>
+          </div>
+          <div class="contact-card" id="cc-hours">
+            <div class="cc-icon" aria-hidden="true">🕐</div>
+            <div>
+              <h4>School Hours</h4>
+              <p>Monday – Saturday<br/>7:30 AM – 1:30 PM<br/>Office: 9:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-card" id="cc-phone">
+            <div class="cc-icon" aria-hidden="true">📞</div>
+            <div>
+              <h4>Contact</h4>
+              <p>Phone: +91 98765 43210<br/>Email: info@ssvbvidyalaya.edu.in</p>
+            </div>
+          </div>
+          <div class="contact-card" id="cc-board">
+            <div class="cc-icon" aria-hidden="true">🏛️</div>
+            <div>
+              <h4>Affiliation</h4>
+              <p>Maharashtra State Board of Secondary &amp; Higher Secondary Education (MSBSHSE)<br/>School Index No.: MH07890</p>
+            </div>
+          </div>
+        </div>
+        <div class="map-wrap reveal reveal-right">
+          <iframe
+            id="school-map"
+            title="School location on Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.5!2d75.3433!3d19.8762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdba3079ec73a93%3A0x31e4d49eb1c70d1a!2sChhatrapati%20Sambhajinagar%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-badge">
+            <span>📍</span> Padegaon, Aurangabad
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-emblem" aria-hidden="true">🪔</div>
+        <h3 class="footer-name-hi">श्री संत विश्राम बाबा विद्यालय</h3>
+        <p class="footer-name-en">Shri Sant Vishram Baba Vidyalaya</p>
+        <p class="footer-tagline">Nurturing Minds · Shaping Futures</p>
+      </div>
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="#about" id="f-about">About Us</a></li>
+          <li><a href="#academics" id="f-academics">Academics</a></li>
+          <li><a href="#achievements" id="f-achievements">Achievements</a></li>
+          <li><a href="#notices" id="f-notices">Notices</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Academics</h4>
+        <ul role="list">
+          <li><a href="#academics" id="f-primary">Primary (Class 1–4)</a></li>
+          <li><a href="#academics" id="f-middle">Middle (Class 5–7)</a></li>
+          <li><a href="#academics" id="f-secondary">Secondary (Class 8–10)</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Location</h4>
+        <address>
+          Nandanvan Colony, Padegaon<br/>
+          Chhatrapati Sambhajinagar<br/>
+          Maharashtra – 431004
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shri Sant Vishram Baba Vidyalaya · Made with ❤️ for our community · Aurangabad, Maharashtra</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
